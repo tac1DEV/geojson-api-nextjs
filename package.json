@@ -5,10 +5,12 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "json": "node scripts/prepare-stations.js"
   },
   "dependencies": {
-    "next": "16.2.7"
+    "next": "16.2.7",
+    "stream-json": "^3.3.0"
   },
   "devDependencies": {
     "@types/node": "^20",
